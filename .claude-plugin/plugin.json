@@ -10,7 +10,7 @@
   "homepage": "https://autopublix.com",
   "license": "MIT",
   "keywords": ["social-media", "instagram", "facebook", "linkedin", "threads", "automation"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.autopublix.com/mcp",
   "supportUrl": "https://autopublix.com/contact",
   "privacyPolicyUrl": "https://autopublix.com/privacy-policy",
