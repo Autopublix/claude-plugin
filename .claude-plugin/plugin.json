@@ -1,0 +1,18 @@
+{
+  "name": "autopublix",
+  "displayName": "AutoPubliX",
+  "version": "0.1.0",
+  "description": "Draft, schedule and publish social posts, manage media, and set up comment-to-DM automations in your AutoPubliX account.",
+  "author": {
+    "name": "AutoPubliX",
+    "url": "https://autopublix.com"
+  },
+  "homepage": "https://autopublix.com",
+  "license": "MIT",
+  "keywords": ["social-media", "instagram", "facebook", "linkedin", "threads", "automation"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://docs.autopublix.com/mcp",
+  "supportUrl": "https://autopublix.com/contact",
+  "privacyPolicyUrl": "https://autopublix.com/privacy-policy",
+  "termsOfServiceUrl": "https://autopublix.com/terms-of-service"
+}
